@@ -1,0 +1,187 @@
+{
+  "title": "Masar local candidate file manifest",
+  "manifest_version": 1,
+  "generated_at": "2026-12-18",
+  "hash_algorithm": "SHA-256",
+  "source_verification": {
+    "MasarCore": {
+      "source_snapshot_version": "v8",
+      "artifact_type": "Published Apps Script library",
+      "published_library_version": "v8",
+      "source_matches_published_library_version": true,
+      "verified_source_file_count": 5,
+      "candidate_included_file_count": 4,
+      "excluded_source_files": [
+        "MasarWeb.js"
+      ]
+    },
+    "Receiver": {
+      "source_snapshot_version": "v6",
+      "artifact_type": "Apps Script project used by a Web App",
+      "web_app_deployment_version": "v6",
+      "source_matches_web_app_deployment_version": true,
+      "verified_source_file_count": 2,
+      "candidate_included_file_count": 2
+    },
+    "method": "Read-only inspection of live version lists and deployments; IDs and response metadata intentionally omitted."
+  },
+  "files": [
+    {
+      "path": "MasarCore/Code.js",
+      "source": "Google Apps Script MasarCore live source snapshot",
+      "version": "MasarCore library source v8; published library version v8",
+      "sanitization_status": "Original verified source; owner/chat, token-property name, spreadsheet IDs, and sheet names replaced with placeholders; live sheet label removed from error text.",
+      "sha256": "3f1a09f8781a9af0c14c872bb1dd2b3ead811f828b7f8cbf5da640396b9ce41f"
+    },
+    {
+      "path": "MasarCore/WebhookCore.js",
+      "source": "Google Apps Script MasarCore live source snapshot",
+      "version": "MasarCore library source v8; published library version v8",
+      "sanitization_status": "Original verified source; Worker URL and its Script Property key replaced with placeholders; generic internal HMAC/replay property labels retained.",
+      "sha256": "273f320817e933b2f505ce3f6ae5d06daadf126ca96bf66526e6581365e7ae45"
+    },
+    {
+      "path": "MasarCore/WebhookProbe.js",
+      "source": "Google Apps Script MasarCore live source snapshot",
+      "version": "MasarCore library source v8; published library version v8",
+      "sanitization_status": "Original verified source; no live endpoint or credential values embedded.",
+      "sha256": "8c896655f7998ed190623b0be414841f5ce5a26f7aaea8e3285f7beeaec4b349"
+    },
+    {
+      "path": "MasarCore/appsscript.json",
+      "source": "Google Apps Script MasarCore live source snapshot",
+      "version": "MasarCore library source v8; published library version v8",
+      "sanitization_status": "Original verified manifest; no project/deployment ID included; generic OAuth scopes and runtime settings retained.",
+      "sha256": "043d2617cf004114baa34e04ee747c0e4caa085ae4b784df8c385b81c0ae3644"
+    },
+    {
+      "path": "PROMPT.md",
+      "source": "Approved Saqr draft supplied with the task",
+      "version": "Approved draft, adapted without dropping requirements",
+      "sanitization_status": "Approved requirements retained; confirms complete MasarWeb exclusion, token-only manual input, authorized discovery/no-guess rules, and no-public-release boundary.",
+      "sha256": "c336a26febb390816441e98e626e80775319b547797e3ff5317912bd22f71f08"
+    },
+    {
+      "path": "README.md",
+      "source": "Prepared locally from the approved task and verified source facts",
+      "version": "Candidate documentation v1",
+      "sanitization_status": "No live identifiers or credentials; documents the separate private Masar prototype, complete MasarWeb exclusion and security reason, future import/link steps, and library-vs-Web-App distinction.",
+      "sha256": "ade5256d9191b2d47d546f78853cea532d6a49d4bdf556f597adf28fd7c71dfd"
+    },
+    {
+      "path": "Receiver/Receiver.js",
+      "source": "Google Apps Script Receiver live source snapshot",
+      "version": "Receiver source v6; Web App deployment version v6",
+      "sanitization_status": "Original verified source; contains no live endpoint, project ID, or credential value.",
+      "sha256": "02005b5cb66366ac1a59b587cd3cea1e392583ecd6e60f9d4cd8e8f1439f569d"
+    },
+    {
+      "path": "Receiver/appsscript.json",
+      "source": "Google Apps Script Receiver live source snapshot",
+      "version": "Receiver source v6; Web App deployment version v6",
+      "sanitization_status": "Original verified manifest; live MasarCore library ID replaced with placeholder; original anonymous web-app access setting retained and documented.",
+      "sha256": "83521d545316b023e73fa406066c8827199db2bbe335a6036dcee85de2427118"
+    },
+    {
+      "path": "fixtures/README.md",
+      "source": "Prepared locally to describe synthetic fixtures",
+      "version": "Candidate fixture documentation v1",
+      "sanitization_status": "Explains fictional values, column mapping, and offline-only use.",
+      "sha256": "b19e7f47f4b89c4d498b450b819f2ef38c8c94f0c12d470ceba094e33bf51d36"
+    },
+    {
+      "path": "fixtures/source_students.synthetic.csv",
+      "source": "Generated locally; synthetic fixture data only",
+      "version": "Candidate fixture v1",
+      "sanitization_status": "Ten invented student IDs/names and grades; no live CSV or grades.",
+      "sha256": "5cec9148d89e33ffe617eada9ef427ebfda34f130e71f5559af9bae548475c13"
+    },
+    {
+      "path": "fixtures/target_after_start.synthetic.csv",
+      "source": "Generated locally; synthetic fixture data only",
+      "version": "Candidate fixture v1",
+      "sanitization_status": "Synthetic post-transfer state; values mirror synthetic source fixture only.",
+      "sha256": "5cec9148d89e33ffe617eada9ef427ebfda34f130e71f5559af9bae548475c13"
+    },
+    {
+      "path": "fixtures/target_blank.synthetic.csv",
+      "source": "Generated locally; synthetic fixture data only",
+      "version": "Candidate fixture v1",
+      "sanitization_status": "Ten invented IDs/names with blank grade cells; matches source identities.",
+      "sha256": "3a086506c6b10fc339c469fd8140baec5a98a62b49ab0a3bfc1c22b4f24c2467"
+    },
+    {
+      "path": "fixtures/telegram_start.synthetic.json",
+      "source": "Generated locally; synthetic fixture data only",
+      "version": "Candidate fixture v1",
+      "sanitization_status": "Illustrative /start update with fictional numeric chat/user IDs; not for sending to Telegram.",
+      "sha256": "e98d2c85cdb01df4ad9ef19b8709f3d5b4856d0eba7646c9a91008dbf057e0db"
+    },
+    {
+      "path": "sample-config.json",
+      "source": "Prepared locally from sanitized source configuration keys",
+      "version": "Candidate config v1; MasarCore library v8 / Receiver Web App deployment v6",
+      "sanitization_status": "All account, spreadsheet, bot, Worker, and library values are placeholders; version types distinguished; token value explicitly prohibited.",
+      "sha256": "326a68205f33b8f8b028c6b5413bcc66dce8d38567bab95de454e2f2aff5bf53"
+    }
+  ],
+  "excluded": [
+    {
+      "artifact": "Apps Script project identifiers, deployment identifiers, and raw version/deployment response metadata",
+      "source": "Live project/version inspection",
+      "reason": "Operational account-linking metadata; excluded from the local candidate."
+    },
+    {
+      "artifact": "Live spreadsheet exports, CSV rows, student names from live data, and grades",
+      "source": "Live Google Sheets data",
+      "reason": "No live data was copied; fixtures are generated synthetically."
+    },
+    {
+      "artifact": "Historical local exports that do not match the verified current source",
+      "source": "Existing local export artifacts",
+      "reason": "Not authoritative for the current library/deployment source; verified live source was used instead."
+    },
+    {
+      "artifact": "Existing private GitHub repository named Masar and a separate local prototype",
+      "source": "Independent prototype",
+      "reason": "The private repository is an existing separate prototype, not MasarCore v8 or Receiver v6; neither prototype source was used in this candidate."
+    },
+    {
+      "artifact": "Standalone Worker source code",
+      "source": "Not present in the verified seven-file Apps Script source set",
+      "reason": "No verified source/version was available in this task; only the Apps Script-side WebhookCore file is included."
+    },
+    {
+      "artifact": "MasarCore/MasarWeb.js source file",
+      "source": "Verified original MasarCore published library source v8",
+      "decision": "Excluded entirely from the local candidate at Eyas’s direction; not present or hashed as an included file.",
+      "reason": "Its unauthenticated getMasarData() returns source and target names and grades. With real sheets connected, an anonymous Web App running as USER_DEPLOYING could expose the deployer’s Sheets data."
+    }
+  ],
+  "verification": {
+    "javascript_syntax": "4/4 JavaScript files included in candidate passed node --check.",
+    "json_parse": "4/4 JSON files parsed successfully",
+    "synthetic_fixtures": "Three ten-row CSV fixtures have matching identities; blank and after-start states verified; grades are within 0-10.",
+    "sanitization_scan": "No Telegram bot token pattern, live Apps Script deployment URL, live Worker URL, live t.me bot URL, user email, original account sheet label, or BOOT_HASH assignment found.",
+    "remaining_urls": "Only generic Telegram API and Google OAuth scope URLs plus official Google Apps Script documentation links; no user-specific URLs.",
+    "runtime_testing": "No live service calls or full application test performed. Existing offline evidence and isolated Worker 18/18 note are described in README; neither represents full-app verification.",
+    "version_distinction": "MasarCore v8 is a published library version, not a Web App deployment; Receiver v6 is a Web App deployment version.",
+    "public_release_gate": "No upload or deployment. Wait for Eyas’s decision before any public release.",
+    "masarweb_exclusion": "MasarWeb.js is absent from the candidate directory and listed as an excluded source file with the owner decision and security reason; no archive copy is retained.",
+    "receiver_web_app_stop": "Receiver manifest uses ANYONE_ANONYMOUS and USER_DEPLOYING. WebhookCore has HMAC and owner checks, but Worker source is absent; end-to-end security is unverified. Do not deploy until the Worker chain is reviewed and Eyas explicitly approves.",
+    "oauth_scopes": "MasarCore manifest requests Sheets, external requests, and ScriptApp/trigger-related scopes; review each and grant least privilege.",
+    "candidate_inventory": "14 included files with per-file hashes, plus manifest.json and manifest.json.sha256."
+  },
+  "manifest_integrity": {
+    "self_hash": "Detached in manifest.json.sha256 to avoid a recursive self-hash.",
+    "files_hash_scope": "All candidate files except manifest.json and its checksum sidecar; manifest.json itself is hashed by the detached sidecar."
+  },
+  "owner_decisions": {
+    "MasarWeb.js": {
+      "status": "confirmed",
+      "decision": "exclude entirely from candidate",
+      "decision_owner": "Eyas",
+      "reason": "Unauthenticated public data-read function can expose names and grades when real sheets are connected."
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "source_versions": {
+    "MasarCore_library_source": "v8",
+    "Receiver_source": "v6",
+    "Receiver_web_app_deployment": "v6"
+  },
+  "masar_core": {
+    "OWNER_CHAT_ID": "REPLACE_WITH_OWNER_CHAT_ID",
+    "BOT_TOKEN_PROPERTY": "REPLACE_WITH_BOT_TOKEN_PROPERTY_NAME",
+    "SOURCE_SPREADSHEET_ID": "REPLACE_WITH_SOURCE_SPREADSHEET_ID",
+    "SOURCE_SHEET": "REPLACE_WITH_SOURCE_SHEET_NAME",
+    "TARGET_SPREADSHEET_ID": "REPLACE_WITH_TARGET_SPREADSHEET_ID",
+    "TARGET_SHEET": "REPLACE_WITH_TARGET_SHEET_NAME"
+  },
+  "telegram": {
+    "bot_token": "DO_NOT_PUT_TOKEN_HERE__user_enters_only_in_Script_Properties",
+    "bot_link": "REPLACE_WITH_TELEGRAM_BOT_URL"
+  },
+  "webhook": {
+    "worker_url": "REPLACE_WITH_WORKER_URL",
+    "worker_url_property_key": "REPLACE_WITH_WORKER_URL_PROPERTY_KEY",
+    "masar_core_library_id": "REPLACE_WITH_MASARCORE_LIBRARY_ID"
+  },
+  "operational_range": {
+    "first_row": 2,
+    "row_count": 10,
+    "grade_column": "C"
+  },
+  "warning": "Sample only. AI must discover other IDs/resources through authorized access. Never put a real token, account ID, spreadsheet ID, URL, or key in this file or commit it."
+}
